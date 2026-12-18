@@ -1,6 +1,6 @@
 {
   "author": "Houng",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "暂只支持70~100等高难或8人副本",
   "supportedJobs": [
     {
@@ -9,9 +9,9 @@
     }
   ],
   "apiVersion": 15,
-  "referencePromeVersion": "1.5.10.4",
+  "referencePromeVersion": "1.5.12.2",
   "downloadUrl": "https://raw.githubusercontent.com/4Houng/HoungDNC/cn/Houng.zip",
   "sourceRepositoryUrl": "",
   "sponsorUrl": "",
-  "sha256": "5891a6f05532b5bc9e5dd135c07b7966f19c66e3b95e8359303447aaf4b1a77b"
+  "sha256": "76945fe708b186a85f0c865f17a0f5ca92160daa6a95b318a86861c357110e66"
 }
